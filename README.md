@@ -80,7 +80,7 @@ sequenceDiagram
     U->>B: Acepta excepcion, pero token expira -> 127.0.0.1
     U->>A: "Quise proceder sin exito, lo recuperas?"
     A->>B: Detecta bug de redireccion y devuelve al login oficial
-    U->>B: Re-ingresa manualmente y reporta error en Mi SSSalud
+    U->>B: Re-ingresa manualmente y reporta error en Mi SSSalud: "Inconsistencias de formulario: No aporta a este regimen, jubilado o en relacion de dependencia".
 
     A->>B: Navega Monotributo en modo solo lectura
     A-->>U: Causa raiz: sigue como "No Aportante" vinculado a [EX_EMPLEADOR]
