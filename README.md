@@ -1,6 +1,6 @@
 # Asistente IA en CLI + MCP para Diagnóstico Real en Portales Estatales (Caso de Estudio: ARCA / Monotributo)
 
-> **TL;DR:** Documentación técnica y métricas reales de dos sesiones consecutivas con un agente IA en terminal, conectado a un navegador local aislado mediante **Model Context Protocol (MCP)**. En ~7 minutos configuró el entorno completo pivoteando de Chrome a Firefox, y luego resolvió un problema real de inconsistencia entre **ARCA (ex-AFIP)** y **Mi SSSalud** —incluyendo un triage criptográfico de certificado TLS, recuperación de sesión, diagnóstico de causa raíz y corrección guiada con freno obligatorio *human-in-the-loop* para confirmar cambios.
+> **TL;DR:** Documentación técnica y métricas reales de dos sesiones consecutivas con un agente IA en terminal, conectado a un navegador local aislado mediante **Model Context Protocol (MCP)**. En ~7 minutos configuró el entorno completo pivoteando de Chrome a Firefox, y luego resolvió un problema real de inconsistencia entre **ARCA (ex-AFIP)** y **Mi SSSalud** —incluyendo un triage criptográfico de certificado TLS, recuperación de sesión, diagnóstico de causa raíz y corrección guiada con freno obligatorio *human-in-the-loop* para confirmar cambios. Asistió en el ajuste de derivación de aportes como monotributista, donde el portal ARCA devolvía un mensaje de "No aporta a este regimen, jubilado o en relacion de dependencia".
 
 ---
 
